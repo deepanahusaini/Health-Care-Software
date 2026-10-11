@@ -56,10 +56,6 @@ The platform is designed with security and privacy in mind. Access to patient in
 
 Contributions, feature requests, and bug reports are welcome. Please open an issue to discuss proposed changes before submitting a pull request.
 
-## License
-
-This project is licensed under the MIT License.
-
 ---
 
 **Developed by Bobby Saini**
